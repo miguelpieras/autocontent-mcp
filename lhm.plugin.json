@@ -1,0 +1,18 @@
+{
+  "identifier": "autocontent-mcp",
+  "name": "AutoContent",
+  "version": "0.1.0",
+  "description": "Turn documents, URLs and text into videos, podcasts, slides, infographics and recurring content.",
+  "author": "AutoContent API",
+  "authorUrl": "https://autocontentapi.com",
+  "homepage": "https://autocontentapi.com/mcp",
+  "cloudEndpoint": "https://mcp.autocontentapi.com/v1",
+  "icon": "https://autocontentapi.com/favicon/favicon-96x96.png",
+  "tags": [
+    "video",
+    "podcast",
+    "slides",
+    "infographics",
+    "content-generation"
+  ]
+}
