@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.autocontentapi/platform",
+  "title": "AutoContent",
+  "description": "Turn documents, URLs and text into videos, podcasts, slides, infographics and recurring content.",
+  "version": "0.1.0",
+  "websiteUrl": "https://autocontentapi.com/mcp",
+  "repository": {
+    "url": "https://github.com/miguelpieras/autocontent-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://autocontentapi.com/favicon/favicon-96x96.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "96x96"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.autocontentapi.com/v1"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "autocontent": {
+      "type": "http",
+      "url": "https://mcp.autocontentapi.com/v1"
+    }
+  }
+}
