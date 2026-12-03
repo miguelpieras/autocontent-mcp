@@ -1,6 +1,6 @@
 # AutoContent MCP Server
 
-Turn PDFs, URLs, documents, videos and text into podcasts, videos, slide decks, infographics, articles, guides, ebooks and quizzes from any MCP client. Your assistant plans the asset, shows the quote, and AutoContent generates it on your account.
+Turn PDFs, URLs, documents, videos and text into podcasts, videos, slide decks, infographics, articles, guides, ebooks and quizzes from any MCP client. Your assistant plans the asset, shows the quote, and AutoContent generates it on your account. AutoContent API is an independent service. It is not affiliated with, sponsored by or endorsed by Google. Gemini, Gemini Notebook and NotebookLM are trademarks of Google LLC.
 
 - **Endpoint:** `https://mcp.autocontentapi.com/v1` (Streamable HTTP)
 - **Auth:** OAuth, sign in with your AutoContent account
